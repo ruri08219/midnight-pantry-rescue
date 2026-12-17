@@ -18,7 +18,7 @@ You need: 250g cold cooked rice, 2 eggs, 1 tbsp oil, 2 garlic cloves finely chop
 2. Pour in the eggs, stir 20 seconds until just set but still glossy. Tip onto a plate.
 3. Same pan, medium heat: garlic 20 seconds until pale gold, never brown.
 4. Add rice and peas straight from frozen. Spread flat, press lightly, leave 2 minutes untouched for a crisp bottom.
-5. Splash in 1 tsp water, cover 30 seconds to steam the top grains. Stir in soy, sugar and chilli; fold the egg back for 20 seconds.
+5. Splash in 1 tsp water, cover with a lid 30 seconds to steam the top grains. Stir in soy, sugar and chilli; fold the egg back for 20 seconds. Taste; add a pinch more salt if flat.
 Pro tip: cold rice fries crisp, warm rice steams and clumps. No cold rice? Spread hot rice on a plate for 5 minutes to dry it first."""
 
 
@@ -29,9 +29,10 @@ Pro tip: cold rice fries crisp, warm rice steams and clumps. No cold rice? Sprea
 # and the covered splash of water fixes the dry top grains that
 # crisping leaves behind. Every quantity, heat and time is stated, the
 # soy-to-sugar ratio is written as 2:1, and the garlic-powder swap
-# covers a cupboard with no fresh garlic. The written card measures
-# 898 characters including its final newline (897 stripped), inside
-# the brief's 600-950 range and the gate's 1000-character cap.
+# covers a cupboard with no fresh garlic. A final taste-and-salt
+# check catches flat seasoning before serving. The written card
+# measures 947 characters including its final newline (946
+# stripped), inside the brief's 600-950 range and the gate's cap.
 
 
 def check_gate(text):
